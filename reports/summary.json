@@ -1,0 +1,96 @@
+{
+  "features": [
+    "vibration_rms",
+    "temperature_c"
+  ],
+  "selected_n_states": 4,
+  "window_size": 25,
+  "window_threshold": 0.04103171840989517,
+  "sequence_threshold": 0.7741479954798592,
+  "training_window_stats": {
+    "mean": 0.978724162650617,
+    "std": 0.26791212692592054,
+    "min": 0.01150223190062647,
+    "p005": 0.21687354702648876,
+    "p01": 0.2951607236941654,
+    "mean_minus_3_5_std": 0.04103171840989517,
+    "n_windows": 5424
+  },
+  "training_sequence_stats": {
+    "mean": 1.0286027546300363,
+    "std": 0.07270135975719343,
+    "min": 0.9009863157289634,
+    "p01": 0.902889664413681,
+    "mean_minus_3_5_std": 0.7741479954798592,
+    "n_sequences": 24
+  },
+  "test_sequence_accuracy": 1.0,
+  "validation_normal_fpr": 0.0,
+  "detected_intervals": [
+    {
+      "start_timestep": 250,
+      "end_timestep": 298,
+      "duration": 49,
+      "min_normalized_ll": -154.18077337090006,
+      "peak_timestep": 274
+    },
+    {
+      "start_timestep": 540,
+      "end_timestep": 623,
+      "duration": 84,
+      "min_normalized_ll": -114.82623726364201,
+      "peak_timestep": 578
+    },
+    {
+      "start_timestep": 861,
+      "end_timestep": 948,
+      "duration": 88,
+      "min_normalized_ll": -46.34090045616713,
+      "peak_timestep": 902
+    },
+    {
+      "start_timestep": 1151,
+      "end_timestep": 1238,
+      "duration": 88,
+      "min_normalized_ll": -42.50973769120891,
+      "peak_timestep": 1211
+    }
+  ],
+  "stream_evaluation": {
+    "point_metrics": {
+      "precision": 0.6893203883495146,
+      "recall": 0.9906976744186047,
+      "f1": 0.8129770992366412,
+      "roc_auc": 0.9645133505598621
+    },
+    "window_overlap_metrics": {
+      "precision": 1.0,
+      "recall": 0.9935691318327974,
+      "f1": 0.9967741935483871,
+      "roc_auc": 0.9999879232522682
+    },
+    "zscore_baseline_point_metrics": {
+      "precision": 1.0,
+      "recall": 0.08837209302325581,
+      "f1": 0.1623931623931624
+    },
+    "fault_type_recall": {
+      "bearing_wear": {
+        "hmm_recall": 0.9846153846153847,
+        "zscore_recall": 0.16923076923076924
+      },
+      "contextual_coupling": {
+        "hmm_recall": 1.0,
+        "zscore_recall": 0.0
+      },
+      "thermal_runaway": {
+        "hmm_recall": 0.9846153846153847,
+        "zscore_recall": 0.0
+      },
+      "vibration_spike": {
+        "hmm_recall": 1.0,
+        "zscore_recall": 0.32
+      }
+    }
+  }
+}
