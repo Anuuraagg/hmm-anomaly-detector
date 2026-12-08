@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment & logs
+.env
+*.log
+
+# Generated binary model artifacts
+artifacts/*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db
