@@ -1,0 +1,1401 @@
+sequence_id,timestep,vibration_rms,temperature_c,true_state,true_regime,is_anomaly,anomaly_type
+0,0,0.46555,38.56569,0,Idle,0,normal
+0,1,0.46469,38.64183,0,Idle,0,normal
+0,2,0.45128,38.93627,0,Idle,0,normal
+0,3,0.5103,38.85607,0,Idle,0,normal
+0,4,0.43615,38.15028,0,Idle,0,normal
+0,5,0.37882,38.3406,0,Idle,0,normal
+0,6,0.32504,37.7995,0,Idle,0,normal
+0,7,0.55329,37.85055,0,Idle,0,normal
+0,8,0.36167,37.74636,0,Idle,0,normal
+0,9,0.51406,38.02538,0,Idle,0,normal
+0,10,0.54929,39.32252,0,Idle,0,normal
+0,11,0.4642,37.32028,0,Idle,0,normal
+0,12,0.54303,38.37273,0,Idle,0,normal
+0,13,0.50278,37.44672,0,Idle,0,normal
+0,14,0.4189,37.61617,0,Idle,0,normal
+0,15,0.45604,37.57329,0,Idle,0,normal
+0,16,0.48488,38.60939,0,Idle,0,normal
+0,17,0.39126,37.66168,0,Idle,0,normal
+0,18,0.51503,38.15617,0,Idle,0,normal
+0,19,0.43017,37.44489,0,Idle,0,normal
+0,20,0.47353,38.56804,0,Idle,0,normal
+0,21,0.48758,39.70865,0,Idle,0,normal
+0,22,0.39284,38.44203,0,Idle,0,normal
+0,23,0.48439,38.06273,0,Idle,0,normal
+0,24,0.25917,37.50952,0,Idle,0,normal
+0,25,0.53426,38.5928,0,Idle,0,normal
+0,26,0.31967,36.54562,0,Idle,0,normal
+0,27,0.27536,37.32268,0,Idle,0,normal
+0,28,0.4556,38.03089,0,Idle,0,normal
+0,29,0.56782,39.30219,0,Idle,0,normal
+0,30,0.36831,39.14474,0,Idle,0,normal
+0,31,0.49303,37.43605,0,Idle,0,normal
+0,32,0.35578,37.28922,0,Idle,0,normal
+0,33,0.54527,37.2088,0,Idle,0,normal
+0,34,0.42597,39.12261,0,Idle,0,normal
+0,35,0.53102,38.14021,0,Idle,0,normal
+0,36,0.52544,38.62086,0,Idle,0,normal
+0,37,0.46251,38.4638,0,Idle,0,normal
+0,38,0.54809,38.43533,0,Idle,0,normal
+0,39,0.32247,37.78367,0,Idle,0,normal
+0,40,1.16848,47.79886,1,Ramp-Up,0,normal
+0,41,1.15975,49.15258,1,Ramp-Up,0,normal
+0,42,1.1855,47.75976,1,Ramp-Up,0,normal
+0,43,1.03585,47.90003,1,Ramp-Up,0,normal
+0,44,1.09023,48.02917,1,Ramp-Up,0,normal
+0,45,1.15701,47.98726,1,Ramp-Up,0,normal
+0,46,1.14828,49.13391,1,Ramp-Up,0,normal
+0,47,1.10948,48.60295,1,Ramp-Up,0,normal
+0,48,1.13106,49.89196,1,Ramp-Up,0,normal
+0,49,1.21094,47.59341,1,Ramp-Up,0,normal
+0,50,1.1184,48.48508,1,Ramp-Up,0,normal
+0,51,1.05967,47.41788,1,Ramp-Up,0,normal
+0,52,0.96439,48.16431,1,Ramp-Up,0,normal
+0,53,1.26968,49.01104,1,Ramp-Up,0,normal
+0,54,1.1855,50.07002,1,Ramp-Up,0,normal
+0,55,0.97576,46.83356,1,Ramp-Up,0,normal
+0,56,0.92064,47.71652,1,Ramp-Up,0,normal
+0,57,1.20833,48.30771,1,Ramp-Up,0,normal
+0,58,1.02377,47.18941,1,Ramp-Up,0,normal
+0,59,1.13617,47.93885,1,Ramp-Up,0,normal
+0,60,1.76645,58.82929,2,Steady Load,0,normal
+0,61,1.71599,58.61041,2,Steady Load,0,normal
+0,62,1.83568,59.17372,2,Steady Load,0,normal
+0,63,1.64691,57.75602,2,Steady Load,0,normal
+0,64,1.82317,58.07471,2,Steady Load,0,normal
+0,65,1.79378,58.16862,2,Steady Load,0,normal
+0,66,1.86606,58.46858,2,Steady Load,0,normal
+0,67,1.64467,58.54633,2,Steady Load,0,normal
+0,68,0.63549,43.04468,3,Cooldown,0,normal
+0,69,0.7585,43.78799,3,Cooldown,0,normal
+0,70,0.77887,45.26135,3,Cooldown,0,normal
+0,71,0.75035,43.40272,3,Cooldown,0,normal
+0,72,0.92306,44.43083,3,Cooldown,0,normal
+0,73,0.93883,43.70844,3,Cooldown,0,normal
+0,74,0.84498,44.04139,3,Cooldown,0,normal
+0,75,0.67537,42.82877,3,Cooldown,0,normal
+0,76,0.68938,42.72991,3,Cooldown,0,normal
+0,77,0.80913,44.8564,3,Cooldown,0,normal
+0,78,0.84414,43.85634,3,Cooldown,0,normal
+0,79,0.89492,43.85519,3,Cooldown,0,normal
+0,80,0.93363,44.45703,3,Cooldown,0,normal
+0,81,0.7202,43.16353,3,Cooldown,0,normal
+0,82,0.47264,38.27976,0,Idle,0,normal
+0,83,0.39212,37.18151,0,Idle,0,normal
+0,84,0.51493,38.39075,0,Idle,0,normal
+0,85,0.73259,37.97038,0,Idle,0,normal
+0,86,0.48117,38.20858,0,Idle,0,normal
+0,87,0.47716,38.08145,0,Idle,0,normal
+0,88,0.46425,38.12415,0,Idle,0,normal
+0,89,0.38141,37.91969,0,Idle,0,normal
+0,90,0.4411,38.04753,0,Idle,0,normal
+0,91,0.39647,37.90357,0,Idle,0,normal
+0,92,0.41414,38.46566,0,Idle,0,normal
+0,93,0.44289,38.34333,0,Idle,0,normal
+0,94,0.35213,38.16221,0,Idle,0,normal
+0,95,0.35295,37.40874,0,Idle,0,normal
+0,96,0.38991,37.30148,0,Idle,0,normal
+0,97,1.14021,47.57606,1,Ramp-Up,0,normal
+0,98,0.98699,47.70769,1,Ramp-Up,0,normal
+0,99,1.92075,57.68772,2,Steady Load,0,normal
+0,100,1.88454,59.37518,2,Steady Load,0,normal
+0,101,1.94174,58.53251,2,Steady Load,0,normal
+0,102,1.75796,58.33863,2,Steady Load,0,normal
+0,103,1.75124,57.59189,2,Steady Load,0,normal
+0,104,1.73314,57.25038,2,Steady Load,0,normal
+0,105,1.65818,58.03776,2,Steady Load,0,normal
+0,106,1.85414,59.74413,2,Steady Load,0,normal
+0,107,1.67486,57.85755,2,Steady Load,0,normal
+0,108,1.71764,57.44678,2,Steady Load,0,normal
+0,109,1.78112,58.46849,2,Steady Load,0,normal
+0,110,1.60507,58.02421,2,Steady Load,0,normal
+0,111,1.90612,59.50512,2,Steady Load,0,normal
+0,112,1.69063,58.21871,2,Steady Load,0,normal
+0,113,1.86942,58.71738,2,Steady Load,0,normal
+0,114,0.82145,43.40872,3,Cooldown,0,normal
+0,115,0.35363,37.79543,0,Idle,0,normal
+0,116,0.5342,39.33966,0,Idle,0,normal
+0,117,0.43537,37.97176,0,Idle,0,normal
+0,118,0.50836,38.00906,0,Idle,0,normal
+0,119,0.37908,35.93994,0,Idle,0,normal
+0,120,0.364,37.52819,0,Idle,0,normal
+0,121,0.51691,37.73841,0,Idle,0,normal
+0,122,0.39808,37.83086,0,Idle,0,normal
+0,123,0.29749,37.91484,0,Idle,0,normal
+0,124,1.09243,48.57928,1,Ramp-Up,0,normal
+0,125,1.02872,47.85883,1,Ramp-Up,0,normal
+0,126,0.92815,46.25896,1,Ramp-Up,0,normal
+0,127,1.06456,47.84672,1,Ramp-Up,0,normal
+0,128,1.13287,49.23013,1,Ramp-Up,0,normal
+0,129,0.9489,46.61117,1,Ramp-Up,0,normal
+0,130,1.14452,48.77473,1,Ramp-Up,0,normal
+0,131,1.09338,49.18796,1,Ramp-Up,0,normal
+0,132,1.19523,49.07221,1,Ramp-Up,0,normal
+0,133,1.25171,48.82623,1,Ramp-Up,0,normal
+0,134,1.17217,49.12624,1,Ramp-Up,0,normal
+0,135,1.19592,47.85004,1,Ramp-Up,0,normal
+0,136,1.07248,46.63851,1,Ramp-Up,0,normal
+0,137,1.1678,47.08843,1,Ramp-Up,0,normal
+0,138,0.76438,47.74614,1,Ramp-Up,0,normal
+0,139,1.19126,48.53033,1,Ramp-Up,0,normal
+0,140,1.04709,47.85677,1,Ramp-Up,0,normal
+0,141,1.75537,57.95814,2,Steady Load,0,normal
+0,142,1.63739,59.1191,2,Steady Load,0,normal
+0,143,1.63079,58.21119,2,Steady Load,0,normal
+0,144,1.819,57.47926,2,Steady Load,0,normal
+0,145,1.86637,59.73093,2,Steady Load,0,normal
+0,146,1.8597,60.12117,2,Steady Load,0,normal
+0,147,1.79511,58.44706,2,Steady Load,0,normal
+0,148,1.69408,57.83112,2,Steady Load,0,normal
+0,149,1.83426,58.94826,2,Steady Load,0,normal
+0,150,1.66682,58.07686,2,Steady Load,0,normal
+0,151,1.7104,58.96222,2,Steady Load,0,normal
+0,152,1.75977,58.68413,2,Steady Load,0,normal
+0,153,1.74181,57.79764,2,Steady Load,0,normal
+0,154,0.90823,43.93087,3,Cooldown,0,normal
+0,155,0.75672,43.59743,3,Cooldown,0,normal
+0,156,0.78837,43.78238,3,Cooldown,0,normal
+0,157,0.77461,44.15474,3,Cooldown,0,normal
+0,158,0.86347,43.98829,3,Cooldown,0,normal
+0,159,0.89747,42.95166,3,Cooldown,0,normal
+0,160,0.77495,44.65904,3,Cooldown,0,normal
+0,161,0.70158,43.07395,3,Cooldown,0,normal
+0,162,0.77724,44.02379,3,Cooldown,0,normal
+0,163,0.8273,43.99946,3,Cooldown,0,normal
+0,164,0.73193,43.99914,3,Cooldown,0,normal
+0,165,0.8663,44.51697,3,Cooldown,0,normal
+0,166,1.00675,45.03863,3,Cooldown,0,normal
+0,167,0.80927,43.54202,3,Cooldown,0,normal
+0,168,0.88589,44.62293,3,Cooldown,0,normal
+0,169,0.76944,45.04921,3,Cooldown,0,normal
+0,170,0.49557,42.66153,3,Cooldown,0,normal
+0,171,0.89942,43.14551,3,Cooldown,0,normal
+0,172,0.75438,43.81031,3,Cooldown,0,normal
+0,173,0.79583,45.21882,3,Cooldown,0,normal
+0,174,0.82674,43.78411,3,Cooldown,0,normal
+0,175,1.01245,44.30622,3,Cooldown,0,normal
+0,176,0.64265,43.6945,3,Cooldown,0,normal
+0,177,0.71442,43.79669,3,Cooldown,0,normal
+0,178,0.83669,44.10466,3,Cooldown,0,normal
+0,179,0.75507,43.85069,3,Cooldown,0,normal
+0,180,0.63411,44.30962,3,Cooldown,0,normal
+0,181,0.72322,43.3881,3,Cooldown,0,normal
+0,182,0.80892,43.74446,3,Cooldown,0,normal
+0,183,0.45022,37.24813,0,Idle,0,normal
+0,184,0.43577,37.68777,0,Idle,0,normal
+0,185,0.44689,37.43163,0,Idle,0,normal
+0,186,0.65851,37.61064,0,Idle,0,normal
+0,187,0.52202,37.18968,0,Idle,0,normal
+0,188,0.38089,38.21131,0,Idle,0,normal
+0,189,1.12764,48.77758,1,Ramp-Up,0,normal
+0,190,1.55047,57.71964,2,Steady Load,0,normal
+0,191,1.94917,60.73459,2,Steady Load,0,normal
+0,192,1.72358,58.95715,2,Steady Load,0,normal
+0,193,1.80529,58.85293,2,Steady Load,0,normal
+0,194,1.60994,57.51835,2,Steady Load,0,normal
+0,195,1.6564,59.27461,2,Steady Load,0,normal
+0,196,1.58085,58.34642,2,Steady Load,0,normal
+0,197,1.61977,58.92773,2,Steady Load,0,normal
+0,198,1.80381,58.86074,2,Steady Load,0,normal
+0,199,1.64054,57.65729,2,Steady Load,0,normal
+0,200,1.74361,57.99426,2,Steady Load,0,normal
+0,201,1.82156,58.84693,2,Steady Load,0,normal
+0,202,0.65544,44.05815,3,Cooldown,0,normal
+0,203,1.04199,43.56067,3,Cooldown,0,normal
+0,204,0.9294,44.9801,3,Cooldown,0,normal
+0,205,0.78299,44.63754,3,Cooldown,0,normal
+0,206,0.9274,44.82744,3,Cooldown,0,normal
+0,207,0.97374,44.11737,3,Cooldown,0,normal
+0,208,0.96262,45.49338,3,Cooldown,0,normal
+0,209,0.66194,43.17188,3,Cooldown,0,normal
+0,210,0.67165,43.94611,3,Cooldown,0,normal
+0,211,0.81241,44.0778,3,Cooldown,0,normal
+0,212,0.55354,42.14222,3,Cooldown,0,normal
+0,213,0.84528,42.41881,3,Cooldown,0,normal
+0,214,0.8697,43.04137,3,Cooldown,0,normal
+0,215,0.83918,44.08301,3,Cooldown,0,normal
+0,216,0.65496,44.08133,3,Cooldown,0,normal
+0,217,0.93522,44.2905,3,Cooldown,0,normal
+0,218,0.80133,43.48158,3,Cooldown,0,normal
+0,219,0.70048,42.335,3,Cooldown,0,normal
+0,220,0.49265,37.91633,0,Idle,0,normal
+0,221,0.46181,38.00611,0,Idle,0,normal
+0,222,0.48747,37.38717,0,Idle,0,normal
+0,223,0.52816,37.49271,0,Idle,0,normal
+0,224,0.64281,37.83805,0,Idle,0,normal
+0,225,0.38076,37.53597,0,Idle,0,normal
+0,226,0.40326,38.83361,0,Idle,0,normal
+0,227,0.32842,38.45767,0,Idle,0,normal
+0,228,0.44467,37.94632,0,Idle,0,normal
+0,229,0.50711,38.22157,0,Idle,0,normal
+0,230,0.52687,39.04902,0,Idle,0,normal
+0,231,0.45269,39.02708,0,Idle,0,normal
+0,232,0.48871,37.68972,0,Idle,0,normal
+0,233,0.42427,37.73445,0,Idle,0,normal
+0,234,0.37463,38.68274,0,Idle,0,normal
+0,235,0.44205,38.05706,0,Idle,0,normal
+0,236,0.45447,37.04664,0,Idle,0,normal
+0,237,0.32122,37.68345,0,Idle,0,normal
+0,238,0.57187,37.62796,0,Idle,0,normal
+0,239,0.36903,38.28243,0,Idle,0,normal
+0,240,0.57109,39.03271,0,Idle,0,normal
+0,241,0.44573,37.70604,0,Idle,0,normal
+0,242,0.4826,39.60384,0,Idle,0,normal
+0,243,0.45221,37.61949,0,Idle,0,normal
+0,244,0.4348,38.07349,0,Idle,0,normal
+0,245,0.47287,38.76508,0,Idle,0,normal
+0,246,0.37145,36.52125,0,Idle,0,normal
+0,247,0.48082,36.84132,0,Idle,0,normal
+0,248,0.62462,39.19336,0,Idle,0,normal
+0,249,0.62596,38.85977,0,Idle,0,normal
+0,250,2.13705,37.35526,0,Idle,1,vibration_spike
+0,251,2.16766,37.487,0,Idle,1,vibration_spike
+0,252,2.12545,37.71737,0,Idle,1,vibration_spike
+0,253,1.90532,37.95995,0,Idle,1,vibration_spike
+0,254,2.2633,38.48676,0,Idle,1,vibration_spike
+0,255,2.3407,38.41409,0,Idle,1,vibration_spike
+0,256,2.05077,38.67061,0,Idle,1,vibration_spike
+0,257,2.53344,38.74707,0,Idle,1,vibration_spike
+0,258,2.42435,38.37126,0,Idle,1,vibration_spike
+0,259,2.37027,49.30999,1,Ramp-Up,1,vibration_spike
+0,260,2.76893,48.57536,1,Ramp-Up,1,vibration_spike
+0,261,2.47792,49.06713,1,Ramp-Up,1,vibration_spike
+0,262,2.91265,49.29468,1,Ramp-Up,1,vibration_spike
+0,263,1.88268,49.41152,1,Ramp-Up,1,vibration_spike
+0,264,3.58009,59.61371,2,Steady Load,1,vibration_spike
+0,265,3.6845,60.61697,2,Steady Load,1,vibration_spike
+0,266,3.29739,59.29091,2,Steady Load,1,vibration_spike
+0,267,3.1439,61.43499,2,Steady Load,1,vibration_spike
+0,268,3.98743,60.66388,2,Steady Load,1,vibration_spike
+0,269,3.80218,60.15443,2,Steady Load,1,vibration_spike
+0,270,2.30066,46.52876,3,Cooldown,1,vibration_spike
+0,271,2.63483,44.90835,3,Cooldown,1,vibration_spike
+0,272,1.59455,41.03357,0,Idle,1,vibration_spike
+0,273,2.315,40.41074,0,Idle,1,vibration_spike
+0,274,1.76289,41.01734,0,Idle,1,vibration_spike
+0,275,0.22217,37.25171,0,Idle,0,normal
+0,276,0.35295,37.99697,0,Idle,0,normal
+0,277,0.39606,37.99228,0,Idle,0,normal
+0,278,0.4604,37.76679,0,Idle,0,normal
+0,279,0.39472,37.83977,0,Idle,0,normal
+0,280,0.39121,36.81006,0,Idle,0,normal
+0,281,0.60663,37.8802,0,Idle,0,normal
+0,282,0.4877,37.8991,0,Idle,0,normal
+0,283,0.26918,38.16845,0,Idle,0,normal
+0,284,0.26184,37.45139,0,Idle,0,normal
+0,285,0.41634,38.94044,0,Idle,0,normal
+0,286,0.37974,38.10473,0,Idle,0,normal
+0,287,0.39545,37.55051,0,Idle,0,normal
+0,288,0.57583,38.5183,0,Idle,0,normal
+0,289,0.50219,37.97464,0,Idle,0,normal
+0,290,0.38873,39.09896,0,Idle,0,normal
+0,291,0.35182,37.93212,0,Idle,0,normal
+0,292,0.50153,39.50931,0,Idle,0,normal
+0,293,1.04104,47.6224,1,Ramp-Up,0,normal
+0,294,1.21879,46.95438,1,Ramp-Up,0,normal
+0,295,1.01872,48.04671,1,Ramp-Up,0,normal
+0,296,0.93432,46.79331,1,Ramp-Up,0,normal
+0,297,1.00188,49.05439,1,Ramp-Up,0,normal
+0,298,0.89138,46.35575,1,Ramp-Up,0,normal
+0,299,1.13245,48.7899,1,Ramp-Up,0,normal
+0,300,1.07104,48.24502,1,Ramp-Up,0,normal
+0,301,1.10941,47.52051,1,Ramp-Up,0,normal
+0,302,1.08199,47.49918,1,Ramp-Up,0,normal
+0,303,1.12603,48.22018,1,Ramp-Up,0,normal
+0,304,1.2279,47.05477,1,Ramp-Up,0,normal
+0,305,0.96619,46.72232,1,Ramp-Up,0,normal
+0,306,1.14099,48.61454,1,Ramp-Up,0,normal
+0,307,1.01943,47.3232,1,Ramp-Up,0,normal
+0,308,1.2478,48.84502,1,Ramp-Up,0,normal
+0,309,1.11573,47.8481,1,Ramp-Up,0,normal
+0,310,0.87226,46.67192,1,Ramp-Up,0,normal
+0,311,1.03731,47.0391,1,Ramp-Up,0,normal
+0,312,1.71125,58.38255,2,Steady Load,0,normal
+0,313,1.68746,58.53084,2,Steady Load,0,normal
+0,314,1.74045,58.20895,2,Steady Load,0,normal
+0,315,1.69916,58.8722,2,Steady Load,0,normal
+0,316,1.72859,58.89951,2,Steady Load,0,normal
+0,317,1.69656,59.40948,2,Steady Load,0,normal
+0,318,1.84452,59.35383,2,Steady Load,0,normal
+0,319,2.01845,59.39253,2,Steady Load,0,normal
+0,320,1.79931,57.82346,2,Steady Load,0,normal
+0,321,0.80724,43.43753,3,Cooldown,0,normal
+0,322,0.89508,44.0676,3,Cooldown,0,normal
+0,323,0.95021,45.76863,3,Cooldown,0,normal
+0,324,0.76264,43.4423,3,Cooldown,0,normal
+0,325,0.25972,36.81384,0,Idle,0,normal
+0,326,1.01738,48.37015,1,Ramp-Up,0,normal
+0,327,1.06371,47.10326,1,Ramp-Up,0,normal
+0,328,1.84605,58.57817,2,Steady Load,0,normal
+0,329,1.8372,59.04526,2,Steady Load,0,normal
+0,330,1.68635,59.3843,2,Steady Load,0,normal
+0,331,1.77194,58.22605,2,Steady Load,0,normal
+0,332,1.90921,58.3688,2,Steady Load,0,normal
+0,333,0.69154,44.00599,3,Cooldown,0,normal
+0,334,0.4322,37.54024,0,Idle,0,normal
+0,335,0.49359,38.81654,0,Idle,0,normal
+0,336,0.36813,38.52919,0,Idle,0,normal
+0,337,0.30583,38.11438,0,Idle,0,normal
+0,338,0.32965,37.48502,0,Idle,0,normal
+0,339,0.52859,38.3275,0,Idle,0,normal
+0,340,0.46241,37.98509,0,Idle,0,normal
+0,341,0.49299,38.20101,0,Idle,0,normal
+0,342,0.52056,38.5787,0,Idle,0,normal
+0,343,0.39903,38.01929,0,Idle,0,normal
+0,344,0.35524,37.93727,0,Idle,0,normal
+0,345,0.44607,37.27778,0,Idle,0,normal
+0,346,0.34339,36.8838,0,Idle,0,normal
+0,347,0.5067,38.39654,0,Idle,0,normal
+0,348,0.4571,38.18175,0,Idle,0,normal
+0,349,0.39581,37.68953,0,Idle,0,normal
+0,350,0.39476,37.16369,0,Idle,0,normal
+0,351,0.30541,37.81591,0,Idle,0,normal
+0,352,0.59723,39.3118,0,Idle,0,normal
+0,353,0.49062,38.39496,0,Idle,0,normal
+0,354,0.48189,37.41894,0,Idle,0,normal
+0,355,0.48109,37.70513,0,Idle,0,normal
+0,356,0.49732,37.59839,0,Idle,0,normal
+0,357,0.41386,37.85466,0,Idle,0,normal
+0,358,0.33269,36.84215,0,Idle,0,normal
+0,359,0.54246,38.00328,0,Idle,0,normal
+0,360,0.37539,37.67925,0,Idle,0,normal
+0,361,0.51371,39.26438,0,Idle,0,normal
+0,362,0.28889,36.66941,0,Idle,0,normal
+0,363,0.44682,37.68442,0,Idle,0,normal
+0,364,0.30924,38.387,0,Idle,0,normal
+0,365,0.39233,37.93951,0,Idle,0,normal
+0,366,0.39013,38.07184,0,Idle,0,normal
+0,367,0.47127,38.34379,0,Idle,0,normal
+0,368,0.33744,36.62801,0,Idle,0,normal
+0,369,0.34033,37.45722,0,Idle,0,normal
+0,370,0.40425,37.99112,0,Idle,0,normal
+0,371,0.3819,38.18469,0,Idle,0,normal
+0,372,0.38335,38.2601,0,Idle,0,normal
+0,373,0.50979,38.26848,0,Idle,0,normal
+0,374,0.27981,38.71862,0,Idle,0,normal
+0,375,0.60694,38.64822,0,Idle,0,normal
+0,376,0.41147,36.84917,0,Idle,0,normal
+0,377,0.44923,38.09344,0,Idle,0,normal
+0,378,1.05526,47.69932,1,Ramp-Up,0,normal
+0,379,1.0518,46.44885,1,Ramp-Up,0,normal
+0,380,1.03559,47.36072,1,Ramp-Up,0,normal
+0,381,1.12355,47.60362,1,Ramp-Up,0,normal
+0,382,1.27042,48.85877,1,Ramp-Up,0,normal
+0,383,1.42223,50.27995,1,Ramp-Up,0,normal
+0,384,0.90102,48.11658,1,Ramp-Up,0,normal
+0,385,1.48375,49.32899,1,Ramp-Up,0,normal
+0,386,1.18185,48.26556,1,Ramp-Up,0,normal
+0,387,1.3199,47.18812,1,Ramp-Up,0,normal
+0,388,1.00085,47.05893,1,Ramp-Up,0,normal
+0,389,1.59764,58.83334,2,Steady Load,0,normal
+0,390,1.92773,59.00658,2,Steady Load,0,normal
+0,391,1.74412,59.60404,2,Steady Load,0,normal
+0,392,1.65048,56.77388,2,Steady Load,0,normal
+0,393,1.60793,58.87784,2,Steady Load,0,normal
+0,394,1.69626,58.308,2,Steady Load,0,normal
+0,395,1.75161,58.33153,2,Steady Load,0,normal
+0,396,1.90841,59.31887,2,Steady Load,0,normal
+0,397,1.78402,60.71199,2,Steady Load,0,normal
+0,398,1.79152,57.75935,2,Steady Load,0,normal
+0,399,1.69677,57.71701,2,Steady Load,0,normal
+0,400,1.75898,57.86717,2,Steady Load,0,normal
+0,401,1.5714,58.47625,2,Steady Load,0,normal
+0,402,1.86328,58.50326,2,Steady Load,0,normal
+0,403,1.79062,58.548,2,Steady Load,0,normal
+0,404,1.77305,59.70883,2,Steady Load,0,normal
+0,405,1.82622,59.4997,2,Steady Load,0,normal
+0,406,1.83029,58.81728,2,Steady Load,0,normal
+0,407,1.6565,59.22103,2,Steady Load,0,normal
+0,408,1.8451,59.11664,2,Steady Load,0,normal
+0,409,1.62093,58.40826,2,Steady Load,0,normal
+0,410,1.85466,58.19128,2,Steady Load,0,normal
+0,411,1.76621,58.80254,2,Steady Load,0,normal
+0,412,1.91028,59.4066,2,Steady Load,0,normal
+0,413,1.75102,58.72032,2,Steady Load,0,normal
+0,414,1.4798,58.76833,2,Steady Load,0,normal
+0,415,1.74301,58.67648,2,Steady Load,0,normal
+0,416,1.58734,58.39192,2,Steady Load,0,normal
+0,417,1.52903,58.31139,2,Steady Load,0,normal
+0,418,1.80329,59.19264,2,Steady Load,0,normal
+0,419,1.69395,57.97613,2,Steady Load,0,normal
+0,420,1.69344,57.52472,2,Steady Load,0,normal
+0,421,1.89688,59.22954,2,Steady Load,0,normal
+0,422,1.67852,57.9471,2,Steady Load,0,normal
+0,423,1.80745,58.69654,2,Steady Load,0,normal
+0,424,1.81742,59.70328,2,Steady Load,0,normal
+0,425,0.87786,42.85084,3,Cooldown,0,normal
+0,426,0.85408,44.14286,3,Cooldown,0,normal
+0,427,0.43103,38.27541,0,Idle,0,normal
+0,428,0.35836,37.67155,0,Idle,0,normal
+0,429,0.55036,37.84474,0,Idle,0,normal
+0,430,0.43415,37.12704,0,Idle,0,normal
+0,431,0.43421,38.86033,0,Idle,0,normal
+0,432,0.3736,38.68455,0,Idle,0,normal
+0,433,0.32991,37.52683,0,Idle,0,normal
+0,434,0.4668,38.5178,0,Idle,0,normal
+0,435,0.32972,36.60726,0,Idle,0,normal
+0,436,0.51964,37.14633,0,Idle,0,normal
+0,437,0.42184,38.12406,0,Idle,0,normal
+0,438,0.41216,38.28078,0,Idle,0,normal
+0,439,0.49137,36.49217,0,Idle,0,normal
+0,440,0.53455,38.69744,0,Idle,0,normal
+0,441,0.31752,37.64853,0,Idle,0,normal
+0,442,1.05897,48.10837,1,Ramp-Up,0,normal
+0,443,1.18382,48.24374,1,Ramp-Up,0,normal
+0,444,1.15501,48.78818,1,Ramp-Up,0,normal
+0,445,1.22621,48.77558,1,Ramp-Up,0,normal
+0,446,1.2556,48.56393,1,Ramp-Up,0,normal
+0,447,1.1854,48.15813,1,Ramp-Up,0,normal
+0,448,1.63778,59.68145,2,Steady Load,0,normal
+0,449,1.66849,58.18889,2,Steady Load,0,normal
+0,450,0.95246,43.18928,3,Cooldown,0,normal
+0,451,0.65033,43.33464,3,Cooldown,0,normal
+0,452,0.90233,44.71371,3,Cooldown,0,normal
+0,453,0.82231,43.41049,3,Cooldown,0,normal
+0,454,0.91931,44.15357,3,Cooldown,0,normal
+0,455,0.49541,39.25976,0,Idle,0,normal
+0,456,0.43858,37.56142,0,Idle,0,normal
+0,457,0.39884,36.70445,0,Idle,0,normal
+0,458,0.37847,38.41595,0,Idle,0,normal
+0,459,0.48154,38.32408,0,Idle,0,normal
+0,460,0.35516,36.84992,0,Idle,0,normal
+0,461,0.43541,37.79778,0,Idle,0,normal
+0,462,0.47174,38.92717,0,Idle,0,normal
+0,463,0.40838,39.63629,0,Idle,0,normal
+0,464,0.36624,37.47033,0,Idle,0,normal
+0,465,0.51762,37.65467,0,Idle,0,normal
+0,466,0.57864,38.79317,0,Idle,0,normal
+0,467,0.47706,38.07872,0,Idle,0,normal
+0,468,0.46095,36.89307,0,Idle,0,normal
+0,469,0.42201,38.52462,0,Idle,0,normal
+0,470,0.2619,37.02723,0,Idle,0,normal
+0,471,0.53698,38.90581,0,Idle,0,normal
+0,472,0.44134,38.54556,0,Idle,0,normal
+0,473,0.40663,37.63461,0,Idle,0,normal
+0,474,0.4286,37.65524,0,Idle,0,normal
+0,475,0.41759,37.55299,0,Idle,0,normal
+0,476,0.45345,37.30278,0,Idle,0,normal
+0,477,0.39945,38.12793,0,Idle,0,normal
+0,478,0.58601,39.02418,0,Idle,0,normal
+0,479,0.46401,37.33429,0,Idle,0,normal
+0,480,0.34899,37.4037,0,Idle,0,normal
+0,481,0.34633,37.1763,0,Idle,0,normal
+0,482,0.41307,38.47543,0,Idle,0,normal
+0,483,0.5255,37.52227,0,Idle,0,normal
+0,484,0.28678,37.11538,0,Idle,0,normal
+0,485,0.57784,38.47953,0,Idle,0,normal
+0,486,0.64869,37.84436,0,Idle,0,normal
+0,487,0.43189,37.64376,0,Idle,0,normal
+0,488,0.41288,38.32697,0,Idle,0,normal
+0,489,0.37963,37.81534,0,Idle,0,normal
+0,490,0.46796,39.14501,0,Idle,0,normal
+0,491,0.43394,37.79851,0,Idle,0,normal
+0,492,0.53293,37.70137,0,Idle,0,normal
+0,493,0.38809,37.88185,0,Idle,0,normal
+0,494,0.34015,37.90234,0,Idle,0,normal
+0,495,0.50244,37.53727,0,Idle,0,normal
+0,496,0.53747,37.76234,0,Idle,0,normal
+0,497,0.39101,38.38178,0,Idle,0,normal
+0,498,0.4707,38.00143,0,Idle,0,normal
+0,499,0.55482,38.82201,0,Idle,0,normal
+0,500,0.38378,37.42684,0,Idle,0,normal
+0,501,0.33819,37.2005,0,Idle,0,normal
+0,502,0.41118,37.2254,0,Idle,0,normal
+0,503,0.54622,37.27675,0,Idle,0,normal
+0,504,0.92938,48.91726,1,Ramp-Up,0,normal
+0,505,1.6359,57.57575,2,Steady Load,0,normal
+0,506,1.62343,58.23699,2,Steady Load,0,normal
+0,507,1.75138,58.22366,2,Steady Load,0,normal
+0,508,1.63539,57.83392,2,Steady Load,0,normal
+0,509,1.63392,58.32975,2,Steady Load,0,normal
+0,510,1.81176,58.55858,2,Steady Load,0,normal
+0,511,1.79004,58.43772,2,Steady Load,0,normal
+0,512,1.78661,59.18636,2,Steady Load,0,normal
+0,513,1.69615,57.64196,2,Steady Load,0,normal
+0,514,1.75044,59.08599,2,Steady Load,0,normal
+0,515,1.7142,57.8428,2,Steady Load,0,normal
+0,516,0.73876,43.8991,3,Cooldown,0,normal
+0,517,0.69821,43.75661,3,Cooldown,0,normal
+0,518,0.73852,45.00595,3,Cooldown,0,normal
+0,519,0.67362,42.79102,3,Cooldown,0,normal
+0,520,0.67701,42.88565,3,Cooldown,0,normal
+0,521,0.83957,44.09037,3,Cooldown,0,normal
+0,522,0.7563,44.20929,3,Cooldown,0,normal
+0,523,0.65526,42.36821,3,Cooldown,0,normal
+0,524,0.49645,38.8531,0,Idle,0,normal
+0,525,0.56692,38.23262,0,Idle,0,normal
+0,526,0.27441,37.1188,0,Idle,0,normal
+0,527,0.43478,38.14216,0,Idle,0,normal
+0,528,0.47299,38.11355,0,Idle,0,normal
+0,529,0.26858,37.30567,0,Idle,0,normal
+0,530,0.29213,37.15093,0,Idle,0,normal
+0,531,0.42405,36.56443,0,Idle,0,normal
+0,532,0.50208,38.62344,0,Idle,0,normal
+0,533,0.47611,39.12907,0,Idle,0,normal
+0,534,0.41404,38.81021,0,Idle,0,normal
+0,535,0.47087,37.60242,0,Idle,0,normal
+0,536,0.5368,38.90652,0,Idle,0,normal
+0,537,0.2935,36.50937,0,Idle,0,normal
+0,538,0.29897,37.89449,0,Idle,0,normal
+0,539,0.51466,38.42747,0,Idle,0,normal
+0,540,1.77997,38.76427,2,Steady Load,1,contextual_coupling
+0,541,1.71368,37.61455,0,Idle,1,contextual_coupling
+0,542,1.83241,38.20119,2,Steady Load,1,contextual_coupling
+0,543,1.72839,37.68766,0,Idle,1,contextual_coupling
+0,544,1.73737,38.0884,2,Steady Load,1,contextual_coupling
+0,545,1.60044,38.937,0,Idle,1,contextual_coupling
+0,546,1.87832,38.76001,2,Steady Load,1,contextual_coupling
+0,547,1.79819,39.17081,0,Idle,1,contextual_coupling
+0,548,1.62573,37.61727,2,Steady Load,1,contextual_coupling
+0,549,1.6827,38.36382,0,Idle,1,contextual_coupling
+0,550,1.69366,37.639,2,Steady Load,1,contextual_coupling
+0,551,1.72051,38.14809,0,Idle,1,contextual_coupling
+0,552,1.79572,38.2245,2,Steady Load,1,contextual_coupling
+0,553,1.54859,38.41201,0,Idle,1,contextual_coupling
+0,554,1.86236,38.21591,2,Steady Load,1,contextual_coupling
+0,555,1.80883,37.92218,0,Idle,1,contextual_coupling
+0,556,1.77092,37.79048,2,Steady Load,1,contextual_coupling
+0,557,1.69782,38.06875,0,Idle,1,contextual_coupling
+0,558,1.7629,37.74671,2,Steady Load,1,contextual_coupling
+0,559,1.58816,38.45856,0,Idle,1,contextual_coupling
+0,560,1.75893,38.26187,2,Steady Load,1,contextual_coupling
+0,561,1.80396,38.08855,0,Idle,1,contextual_coupling
+0,562,1.74532,38.00754,2,Steady Load,1,contextual_coupling
+0,563,1.69672,38.38712,0,Idle,1,contextual_coupling
+0,564,1.92399,38.60826,2,Steady Load,1,contextual_coupling
+0,565,1.76937,38.62539,0,Idle,1,contextual_coupling
+0,566,1.5087,38.37555,2,Steady Load,1,contextual_coupling
+0,567,1.80194,38.24643,0,Idle,1,contextual_coupling
+0,568,1.71611,37.68303,2,Steady Load,1,contextual_coupling
+0,569,1.68099,37.74158,0,Idle,1,contextual_coupling
+0,570,1.80996,39.02592,2,Steady Load,1,contextual_coupling
+0,571,1.89416,37.7325,0,Idle,1,contextual_coupling
+0,572,1.65984,37.78767,2,Steady Load,1,contextual_coupling
+0,573,1.62833,37.64867,0,Idle,1,contextual_coupling
+0,574,1.67361,38.68096,2,Steady Load,1,contextual_coupling
+0,575,1.65539,38.77919,0,Idle,1,contextual_coupling
+0,576,1.84307,38.3568,2,Steady Load,1,contextual_coupling
+0,577,1.83062,37.45131,0,Idle,1,contextual_coupling
+0,578,1.66976,38.30418,2,Steady Load,1,contextual_coupling
+0,579,1.74009,38.98608,0,Idle,1,contextual_coupling
+0,580,1.6301,37.90467,2,Steady Load,1,contextual_coupling
+0,581,1.71235,37.91476,0,Idle,1,contextual_coupling
+0,582,1.62616,37.9379,2,Steady Load,1,contextual_coupling
+0,583,1.6979,38.99615,0,Idle,1,contextual_coupling
+0,584,1.62818,38.64835,2,Steady Load,1,contextual_coupling
+0,585,1.83449,37.91807,0,Idle,1,contextual_coupling
+0,586,1.74339,38.51676,2,Steady Load,1,contextual_coupling
+0,587,1.75699,38.24518,0,Idle,1,contextual_coupling
+0,588,1.65891,38.56435,2,Steady Load,1,contextual_coupling
+0,589,1.6863,38.21576,0,Idle,1,contextual_coupling
+0,590,1.73582,38.67079,2,Steady Load,1,contextual_coupling
+0,591,1.89351,37.79422,0,Idle,1,contextual_coupling
+0,592,1.72473,37.38357,2,Steady Load,1,contextual_coupling
+0,593,1.85333,38.22412,0,Idle,1,contextual_coupling
+0,594,1.69303,38.22872,2,Steady Load,1,contextual_coupling
+0,595,1.72925,37.79749,0,Idle,1,contextual_coupling
+0,596,1.82692,38.55461,2,Steady Load,1,contextual_coupling
+0,597,1.79058,37.82599,0,Idle,1,contextual_coupling
+0,598,1.65393,38.13755,2,Steady Load,1,contextual_coupling
+0,599,1.792,38.47593,0,Idle,1,contextual_coupling
+0,600,0.91169,47.01203,1,Ramp-Up,0,normal
+0,601,1.21109,48.42539,1,Ramp-Up,0,normal
+0,602,1.08177,47.58023,1,Ramp-Up,0,normal
+0,603,1.117,48.13999,1,Ramp-Up,0,normal
+0,604,0.888,47.73361,1,Ramp-Up,0,normal
+0,605,0.87741,48.25675,1,Ramp-Up,0,normal
+0,606,0.99973,47.9641,1,Ramp-Up,0,normal
+0,607,0.96423,47.45197,1,Ramp-Up,0,normal
+0,608,1.85497,59.81535,2,Steady Load,0,normal
+0,609,1.8181,58.67184,2,Steady Load,0,normal
+0,610,1.73503,58.37027,2,Steady Load,0,normal
+0,611,1.78396,58.45984,2,Steady Load,0,normal
+0,612,1.6966,58.26752,2,Steady Load,0,normal
+0,613,1.76175,59.3399,2,Steady Load,0,normal
+0,614,1.85244,58.37321,2,Steady Load,0,normal
+0,615,1.63368,58.7412,2,Steady Load,0,normal
+0,616,1.59312,58.39418,2,Steady Load,0,normal
+0,617,1.7352,58.67485,2,Steady Load,0,normal
+0,618,1.79048,58.9703,2,Steady Load,0,normal
+0,619,1.84115,58.25126,2,Steady Load,0,normal
+0,620,1.77704,59.50487,2,Steady Load,0,normal
+0,621,1.70328,57.64994,2,Steady Load,0,normal
+0,622,0.78615,44.99912,3,Cooldown,0,normal
+0,623,0.56718,38.3629,0,Idle,0,normal
+0,624,0.47389,38.66987,0,Idle,0,normal
+0,625,0.65133,39.26577,0,Idle,0,normal
+0,626,0.55472,38.69654,0,Idle,0,normal
+0,627,0.5755,37.96912,0,Idle,0,normal
+0,628,0.57582,37.95393,0,Idle,0,normal
+0,629,0.50359,38.47641,0,Idle,0,normal
+0,630,0.57773,38.38244,0,Idle,0,normal
+0,631,0.46701,37.71333,0,Idle,0,normal
+0,632,0.33543,37.92187,0,Idle,0,normal
+0,633,0.3869,37.47079,0,Idle,0,normal
+0,634,0.4564,38.65192,0,Idle,0,normal
+0,635,0.38735,37.28652,0,Idle,0,normal
+0,636,0.57026,38.50826,0,Idle,0,normal
+0,637,0.33647,38.6348,0,Idle,0,normal
+0,638,0.44893,37.15012,0,Idle,0,normal
+0,639,0.33701,38.56748,0,Idle,0,normal
+0,640,0.52902,38.45075,0,Idle,0,normal
+0,641,0.48757,36.60296,0,Idle,0,normal
+0,642,0.47409,38.10267,0,Idle,0,normal
+0,643,0.51352,38.92268,0,Idle,0,normal
+0,644,0.46012,38.24133,0,Idle,0,normal
+0,645,0.44307,36.88117,0,Idle,0,normal
+0,646,0.5291,37.83809,0,Idle,0,normal
+0,647,0.46079,37.96591,0,Idle,0,normal
+0,648,0.60091,38.54279,0,Idle,0,normal
+0,649,0.40218,37.57189,0,Idle,0,normal
+0,650,0.45136,37.16244,0,Idle,0,normal
+0,651,0.48707,38.15435,0,Idle,0,normal
+0,652,0.41126,37.69753,0,Idle,0,normal
+0,653,0.32919,37.08038,0,Idle,0,normal
+0,654,0.50283,38.66829,0,Idle,0,normal
+0,655,0.44654,37.92257,0,Idle,0,normal
+0,656,0.392,37.89035,0,Idle,0,normal
+0,657,0.50343,37.61861,0,Idle,0,normal
+0,658,0.28089,37.51774,0,Idle,0,normal
+0,659,0.33802,38.04905,0,Idle,0,normal
+0,660,0.38291,37.39249,0,Idle,0,normal
+0,661,0.40129,38.44074,0,Idle,0,normal
+0,662,0.52872,39.50064,0,Idle,0,normal
+0,663,0.50392,37.93863,0,Idle,0,normal
+0,664,0.38613,37.3669,0,Idle,0,normal
+0,665,0.59637,37.81416,0,Idle,0,normal
+0,666,0.553,37.94473,0,Idle,0,normal
+0,667,0.54333,36.95757,0,Idle,0,normal
+0,668,0.24926,36.57939,0,Idle,0,normal
+0,669,1.1502,46.71361,1,Ramp-Up,0,normal
+0,670,1.20644,48.45393,1,Ramp-Up,0,normal
+0,671,1.16257,48.41962,1,Ramp-Up,0,normal
+0,672,1.07675,47.13843,1,Ramp-Up,0,normal
+0,673,1.17332,48.74953,1,Ramp-Up,0,normal
+0,674,1.53179,56.47885,2,Steady Load,0,normal
+0,675,1.68019,59.02672,2,Steady Load,0,normal
+0,676,1.63578,58.30133,2,Steady Load,0,normal
+0,677,1.59147,57.76958,2,Steady Load,0,normal
+0,678,1.82298,58.89486,2,Steady Load,0,normal
+0,679,1.66009,58.88252,2,Steady Load,0,normal
+0,680,1.65673,57.62983,2,Steady Load,0,normal
+0,681,1.56113,58.39531,2,Steady Load,0,normal
+0,682,1.6867,58.48574,2,Steady Load,0,normal
+0,683,1.68663,59.51083,2,Steady Load,0,normal
+0,684,1.79867,59.72664,2,Steady Load,0,normal
+0,685,1.83219,58.38291,2,Steady Load,0,normal
+0,686,1.73931,59.48748,2,Steady Load,0,normal
+0,687,1.79142,59.11152,2,Steady Load,0,normal
+0,688,1.63862,57.02291,2,Steady Load,0,normal
+0,689,1.79072,57.88931,2,Steady Load,0,normal
+0,690,1.8809,58.33824,2,Steady Load,0,normal
+0,691,1.71777,58.29185,2,Steady Load,0,normal
+0,692,1.62973,59.10173,2,Steady Load,0,normal
+0,693,1.80931,58.54987,2,Steady Load,0,normal
+0,694,1.60466,58.11005,2,Steady Load,0,normal
+0,695,1.85297,58.76825,2,Steady Load,0,normal
+0,696,1.5606,57.86499,2,Steady Load,0,normal
+0,697,1.72169,58.17841,2,Steady Load,0,normal
+0,698,1.71756,57.18722,2,Steady Load,0,normal
+0,699,1.70224,58.67551,2,Steady Load,0,normal
+0,700,1.77901,59.29778,2,Steady Load,0,normal
+0,701,1.92229,59.08152,2,Steady Load,0,normal
+0,702,1.709,59.24124,2,Steady Load,0,normal
+0,703,1.72494,60.1941,2,Steady Load,0,normal
+0,704,1.58873,57.03424,2,Steady Load,0,normal
+0,705,0.79534,43.52398,3,Cooldown,0,normal
+0,706,0.67242,43.29359,3,Cooldown,0,normal
+0,707,1.00816,45.19705,3,Cooldown,0,normal
+0,708,1.04025,44.82814,3,Cooldown,0,normal
+0,709,0.87653,44.76399,3,Cooldown,0,normal
+0,710,0.84846,44.072,3,Cooldown,0,normal
+0,711,0.70928,44.79249,3,Cooldown,0,normal
+0,712,0.95759,44.05525,3,Cooldown,0,normal
+0,713,0.62062,43.5787,3,Cooldown,0,normal
+0,714,0.79802,44.70068,3,Cooldown,0,normal
+0,715,0.98996,43.87385,3,Cooldown,0,normal
+0,716,0.97932,44.36595,3,Cooldown,0,normal
+0,717,0.83312,45.36781,3,Cooldown,0,normal
+0,718,0.48231,38.76534,0,Idle,0,normal
+0,719,0.79977,47.20955,1,Ramp-Up,0,normal
+0,720,1.13515,48.3818,1,Ramp-Up,0,normal
+0,721,1.20797,49.0923,1,Ramp-Up,0,normal
+0,722,1.96507,58.60339,2,Steady Load,0,normal
+0,723,1.73009,58.19821,2,Steady Load,0,normal
+0,724,1.68132,58.17649,2,Steady Load,0,normal
+0,725,1.89072,59.67254,2,Steady Load,0,normal
+0,726,1.78513,59.17307,2,Steady Load,0,normal
+0,727,1.54431,58.70743,2,Steady Load,0,normal
+0,728,1.67176,58.67997,2,Steady Load,0,normal
+0,729,1.8121,57.85848,2,Steady Load,0,normal
+0,730,1.82673,59.09543,2,Steady Load,0,normal
+0,731,1.84048,59.09845,2,Steady Load,0,normal
+0,732,1.83331,58.54145,2,Steady Load,0,normal
+0,733,1.85064,59.33971,2,Steady Load,0,normal
+0,734,1.67807,59.6928,2,Steady Load,0,normal
+0,735,1.75971,57.96968,2,Steady Load,0,normal
+0,736,2.0491,57.72138,2,Steady Load,0,normal
+0,737,1.76449,58.77936,2,Steady Load,0,normal
+0,738,1.82788,57.88066,2,Steady Load,0,normal
+0,739,1.5656,57.13566,2,Steady Load,0,normal
+0,740,1.59414,59.47903,2,Steady Load,0,normal
+0,741,1.6691,56.96498,2,Steady Load,0,normal
+0,742,1.8418,59.1871,2,Steady Load,0,normal
+0,743,0.7665,43.79257,3,Cooldown,0,normal
+0,744,0.84024,43.26479,3,Cooldown,0,normal
+0,745,0.92798,44.06502,3,Cooldown,0,normal
+0,746,0.72168,44.51738,3,Cooldown,0,normal
+0,747,0.92125,44.37829,3,Cooldown,0,normal
+0,748,1.10442,45.52904,3,Cooldown,0,normal
+0,749,0.82994,44.83309,3,Cooldown,0,normal
+0,750,0.75076,44.56906,3,Cooldown,0,normal
+0,751,0.87574,44.73928,3,Cooldown,0,normal
+0,752,0.87661,44.69759,3,Cooldown,0,normal
+0,753,0.81682,42.92248,3,Cooldown,0,normal
+0,754,0.52174,39.74317,0,Idle,0,normal
+0,755,0.5145,38.20334,0,Idle,0,normal
+0,756,0.5178,37.94796,0,Idle,0,normal
+0,757,0.48108,38.49937,0,Idle,0,normal
+0,758,0.46412,38.72891,0,Idle,0,normal
+0,759,0.37242,37.83476,0,Idle,0,normal
+0,760,0.46375,37.93176,0,Idle,0,normal
+0,761,0.42447,37.27911,0,Idle,0,normal
+0,762,0.47872,37.63449,0,Idle,0,normal
+0,763,0.4191,36.82107,0,Idle,0,normal
+0,764,0.55718,37.77282,0,Idle,0,normal
+0,765,0.55056,39.11676,0,Idle,0,normal
+0,766,0.34295,38.19504,0,Idle,0,normal
+0,767,0.56402,38.64019,0,Idle,0,normal
+0,768,0.47234,39.14249,0,Idle,0,normal
+0,769,0.35,38.27982,0,Idle,0,normal
+0,770,0.44094,39.509,0,Idle,0,normal
+0,771,0.33762,37.27353,0,Idle,0,normal
+0,772,0.40354,38.59855,0,Idle,0,normal
+0,773,0.44543,37.66347,0,Idle,0,normal
+0,774,0.42038,36.97663,0,Idle,0,normal
+0,775,0.40185,38.72472,0,Idle,0,normal
+0,776,0.58863,38.41165,0,Idle,0,normal
+0,777,0.3874,37.22003,0,Idle,0,normal
+0,778,0.37015,38.25576,0,Idle,0,normal
+0,779,0.54113,38.13057,0,Idle,0,normal
+0,780,0.50843,36.88306,0,Idle,0,normal
+0,781,0.39035,37.07338,0,Idle,0,normal
+0,782,0.48502,37.89825,0,Idle,0,normal
+0,783,1.25589,48.216,1,Ramp-Up,0,normal
+0,784,1.18087,47.959,1,Ramp-Up,0,normal
+0,785,1.705,57.80114,2,Steady Load,0,normal
+0,786,1.67176,58.04826,2,Steady Load,0,normal
+0,787,1.59814,56.269,2,Steady Load,0,normal
+0,788,1.84765,57.64435,2,Steady Load,0,normal
+0,789,0.88675,44.64232,3,Cooldown,0,normal
+0,790,0.68661,44.39174,3,Cooldown,0,normal
+0,791,0.71333,45.21261,3,Cooldown,0,normal
+0,792,0.82271,44.60978,3,Cooldown,0,normal
+0,793,0.72857,43.79477,3,Cooldown,0,normal
+0,794,0.75544,43.94022,3,Cooldown,0,normal
+0,795,0.82196,44.22993,3,Cooldown,0,normal
+0,796,0.4105,38.16914,0,Idle,0,normal
+0,797,0.51786,38.42026,0,Idle,0,normal
+0,798,0.43108,37.72044,0,Idle,0,normal
+0,799,0.50443,37.59708,0,Idle,0,normal
+0,800,0.45705,38.10625,0,Idle,0,normal
+0,801,0.35485,37.42197,0,Idle,0,normal
+0,802,0.45519,37.64058,0,Idle,0,normal
+0,803,0.48885,37.71751,0,Idle,0,normal
+0,804,0.32474,38.0534,0,Idle,0,normal
+0,805,0.44611,37.86204,0,Idle,0,normal
+0,806,0.42827,38.09784,0,Idle,0,normal
+0,807,0.50232,37.33863,0,Idle,0,normal
+0,808,0.60801,38.09286,0,Idle,0,normal
+0,809,0.48589,38.32118,0,Idle,0,normal
+0,810,0.4024,37.43093,0,Idle,0,normal
+0,811,0.52803,38.24341,0,Idle,0,normal
+0,812,0.46164,37.89904,0,Idle,0,normal
+0,813,0.48037,39.42852,0,Idle,0,normal
+0,814,0.40095,37.73953,0,Idle,0,normal
+0,815,0.20405,37.22215,0,Idle,0,normal
+0,816,0.38832,38.34868,0,Idle,0,normal
+0,817,0.41524,38.52378,0,Idle,0,normal
+0,818,0.35747,38.64232,0,Idle,0,normal
+0,819,0.61968,38.22316,0,Idle,0,normal
+0,820,0.41311,37.74129,0,Idle,0,normal
+0,821,0.48931,37.7733,0,Idle,0,normal
+0,822,0.57701,38.67945,0,Idle,0,normal
+0,823,0.40178,37.74442,0,Idle,0,normal
+0,824,0.45972,38.06329,0,Idle,0,normal
+0,825,0.41428,36.83879,0,Idle,0,normal
+0,826,0.37767,38.25343,0,Idle,0,normal
+0,827,0.51798,37.8837,0,Idle,0,normal
+0,828,0.6111,38.72158,0,Idle,0,normal
+0,829,0.52803,38.25226,0,Idle,0,normal
+0,830,1.09153,47.60663,1,Ramp-Up,0,normal
+0,831,1.20214,47.02374,1,Ramp-Up,0,normal
+0,832,1.2245,47.96333,1,Ramp-Up,0,normal
+0,833,1.24492,48.33238,1,Ramp-Up,0,normal
+0,834,0.92954,47.58303,1,Ramp-Up,0,normal
+0,835,1.15411,48.45414,1,Ramp-Up,0,normal
+0,836,1.20245,49.65749,1,Ramp-Up,0,normal
+0,837,1.29709,48.92597,1,Ramp-Up,0,normal
+0,838,1.19706,48.5648,1,Ramp-Up,0,normal
+0,839,1.02555,47.01797,1,Ramp-Up,0,normal
+0,840,1.1021,48.22423,1,Ramp-Up,0,normal
+0,841,1.05667,46.29178,1,Ramp-Up,0,normal
+0,842,1.0289,47.81694,1,Ramp-Up,0,normal
+0,843,1.15253,47.23484,1,Ramp-Up,0,normal
+0,844,1.21587,48.50612,1,Ramp-Up,0,normal
+0,845,1.14701,48.6465,1,Ramp-Up,0,normal
+0,846,1.24603,48.65684,1,Ramp-Up,0,normal
+0,847,1.57282,58.71345,2,Steady Load,0,normal
+0,848,0.72142,43.56263,3,Cooldown,0,normal
+0,849,0.77209,43.97621,3,Cooldown,0,normal
+0,850,0.79331,44.61111,3,Cooldown,0,normal
+0,851,0.58499,42.3924,3,Cooldown,0,normal
+0,852,0.61865,43.28176,3,Cooldown,0,normal
+0,853,0.79437,43.89739,3,Cooldown,0,normal
+0,854,0.66956,44.11735,3,Cooldown,0,normal
+0,855,0.80636,44.58958,3,Cooldown,0,normal
+0,856,0.50024,42.61649,3,Cooldown,0,normal
+0,857,0.82966,44.74197,3,Cooldown,0,normal
+0,858,0.66106,42.98413,3,Cooldown,0,normal
+0,859,0.76665,44.3324,3,Cooldown,0,normal
+0,860,0.68236,46.89327,3,Cooldown,1,thermal_runaway
+0,861,1.01419,48.00076,3,Cooldown,1,thermal_runaway
+0,862,0.80618,46.55973,3,Cooldown,1,thermal_runaway
+0,863,0.9282,46.704,3,Cooldown,1,thermal_runaway
+0,864,0.70103,48.49703,3,Cooldown,1,thermal_runaway
+0,865,1.04921,48.22117,3,Cooldown,1,thermal_runaway
+0,866,0.95323,48.50558,3,Cooldown,1,thermal_runaway
+0,867,0.80183,49.1191,3,Cooldown,1,thermal_runaway
+0,868,1.14542,49.6176,3,Cooldown,1,thermal_runaway
+0,869,0.9241,50.23661,3,Cooldown,1,thermal_runaway
+0,870,0.51476,44.26523,0,Idle,1,thermal_runaway
+0,871,0.73354,43.06662,0,Idle,1,thermal_runaway
+0,872,0.38211,42.9009,0,Idle,1,thermal_runaway
+0,873,0.35045,43.20022,0,Idle,1,thermal_runaway
+0,874,0.30673,44.58139,0,Idle,1,thermal_runaway
+0,875,0.32819,44.84891,0,Idle,1,thermal_runaway
+0,876,0.85042,44.31945,0,Idle,1,thermal_runaway
+0,877,0.62862,41.78237,0,Idle,1,thermal_runaway
+0,878,0.8725,53.93214,1,Ramp-Up,1,thermal_runaway
+0,879,1.44198,53.0094,1,Ramp-Up,1,thermal_runaway
+0,880,1.34155,55.23333,1,Ramp-Up,1,thermal_runaway
+0,881,1.70541,66.17647,2,Steady Load,1,thermal_runaway
+0,882,1.97618,64.00616,2,Steady Load,1,thermal_runaway
+0,883,2.20042,66.99354,2,Steady Load,1,thermal_runaway
+0,884,1.30763,64.55882,2,Steady Load,1,thermal_runaway
+0,885,2.29596,65.86404,2,Steady Load,1,thermal_runaway
+0,886,1.79529,67.5381,2,Steady Load,1,thermal_runaway
+0,887,1.43795,66.49198,2,Steady Load,1,thermal_runaway
+0,888,1.91258,65.79063,2,Steady Load,1,thermal_runaway
+0,889,2.08218,65.90086,2,Steady Load,1,thermal_runaway
+0,890,1.8374,67.42567,2,Steady Load,1,thermal_runaway
+0,891,2.07876,66.6361,2,Steady Load,1,thermal_runaway
+0,892,2.37514,67.66922,2,Steady Load,1,thermal_runaway
+0,893,1.91847,66.32719,2,Steady Load,1,thermal_runaway
+0,894,2.52744,65.55398,2,Steady Load,1,thermal_runaway
+0,895,1.98634,66.97743,2,Steady Load,1,thermal_runaway
+0,896,1.00144,55.43867,3,Cooldown,1,thermal_runaway
+0,897,0.95519,52.9897,3,Cooldown,1,thermal_runaway
+0,898,0.69679,53.81802,3,Cooldown,1,thermal_runaway
+0,899,0.68997,49.26424,0,Idle,1,thermal_runaway
+0,900,0.70829,48.4189,0,Idle,1,thermal_runaway
+0,901,0.56953,50.03987,0,Idle,1,thermal_runaway
+0,902,0.33463,48.57892,0,Idle,1,thermal_runaway
+0,903,0.98481,50.06908,0,Idle,1,thermal_runaway
+0,904,0.89036,48.97604,0,Idle,1,thermal_runaway
+0,905,0.29529,50.0365,0,Idle,1,thermal_runaway
+0,906,0.70563,49.82205,0,Idle,1,thermal_runaway
+0,907,0.94303,49.17549,0,Idle,1,thermal_runaway
+0,908,0.76199,50.86329,0,Idle,1,thermal_runaway
+0,909,0.4868,48.60992,0,Idle,1,thermal_runaway
+0,910,0.83016,49.89199,0,Idle,1,thermal_runaway
+0,911,0.46319,50.24684,0,Idle,1,thermal_runaway
+0,912,0.73632,49.59337,0,Idle,1,thermal_runaway
+0,913,0.36437,49.84504,0,Idle,1,thermal_runaway
+0,914,0.05,52.35556,0,Idle,1,thermal_runaway
+0,915,0.53156,51.12955,0,Idle,1,thermal_runaway
+0,916,0.8378,52.24252,0,Idle,1,thermal_runaway
+0,917,0.69335,51.15809,0,Idle,1,thermal_runaway
+0,918,0.79628,49.75885,0,Idle,1,thermal_runaway
+0,919,1.04291,52.32274,0,Idle,1,thermal_runaway
+0,920,0.64171,52.44602,0,Idle,1,thermal_runaway
+0,921,0.68974,52.09633,0,Idle,1,thermal_runaway
+0,922,0.64493,60.01961,1,Ramp-Up,1,thermal_runaway
+0,923,1.05597,64.66752,1,Ramp-Up,1,thermal_runaway
+0,924,1.00233,63.93654,1,Ramp-Up,1,thermal_runaway
+0,925,1.13235,48.17754,1,Ramp-Up,0,normal
+0,926,1.04058,48.3131,1,Ramp-Up,0,normal
+0,927,1.61052,58.47029,2,Steady Load,0,normal
+0,928,1.69726,58.31305,2,Steady Load,0,normal
+0,929,1.46847,57.94134,2,Steady Load,0,normal
+0,930,1.68932,58.48925,2,Steady Load,0,normal
+0,931,1.9119,60.01267,2,Steady Load,0,normal
+0,932,1.7321,58.68209,2,Steady Load,0,normal
+0,933,1.87764,59.29395,2,Steady Load,0,normal
+0,934,1.79335,58.67364,2,Steady Load,0,normal
+0,935,2.03593,60.11415,2,Steady Load,0,normal
+0,936,1.70644,58.32918,2,Steady Load,0,normal
+0,937,1.76551,57.78416,2,Steady Load,0,normal
+0,938,1.89176,59.69656,2,Steady Load,0,normal
+0,939,1.51867,57.70875,2,Steady Load,0,normal
+0,940,1.87043,59.75145,2,Steady Load,0,normal
+0,941,1.88033,59.54354,2,Steady Load,0,normal
+0,942,1.71191,57.06015,2,Steady Load,0,normal
+0,943,1.86771,58.90362,2,Steady Load,0,normal
+0,944,1.89753,58.57487,2,Steady Load,0,normal
+0,945,1.67087,57.90789,2,Steady Load,0,normal
+0,946,1.76125,57.24906,2,Steady Load,0,normal
+0,947,1.56707,59.17227,2,Steady Load,0,normal
+0,948,1.84752,59.53325,2,Steady Load,0,normal
+0,949,1.91405,59.16356,2,Steady Load,0,normal
+0,950,1.94291,58.9543,2,Steady Load,0,normal
+0,951,1.84792,57.87355,2,Steady Load,0,normal
+0,952,1.76224,58.52522,2,Steady Load,0,normal
+0,953,1.82143,59.8545,2,Steady Load,0,normal
+0,954,1.8998,58.62019,2,Steady Load,0,normal
+0,955,1.92704,58.10858,2,Steady Load,0,normal
+0,956,1.59581,57.99933,2,Steady Load,0,normal
+0,957,1.8474,59.6626,2,Steady Load,0,normal
+0,958,1.7188,58.49632,2,Steady Load,0,normal
+0,959,1.78242,58.11868,2,Steady Load,0,normal
+0,960,1.57995,58.73521,2,Steady Load,0,normal
+0,961,1.82352,58.19229,2,Steady Load,0,normal
+0,962,1.65017,58.81765,2,Steady Load,0,normal
+0,963,1.72351,57.92834,2,Steady Load,0,normal
+0,964,0.73432,44.31259,3,Cooldown,0,normal
+0,965,0.41797,37.95036,0,Idle,0,normal
+0,966,0.41121,38.4858,0,Idle,0,normal
+0,967,0.51814,38.61932,0,Idle,0,normal
+0,968,0.37648,38.91337,0,Idle,0,normal
+0,969,0.33385,37.68339,0,Idle,0,normal
+0,970,1.05235,47.75968,1,Ramp-Up,0,normal
+0,971,1.35323,47.97112,1,Ramp-Up,0,normal
+0,972,1.79295,59.38093,2,Steady Load,0,normal
+0,973,1.74841,56.93277,2,Steady Load,0,normal
+0,974,1.96061,59.13221,2,Steady Load,0,normal
+0,975,1.79865,59.40486,2,Steady Load,0,normal
+0,976,1.72073,57.56585,2,Steady Load,0,normal
+0,977,1.69093,57.27546,2,Steady Load,0,normal
+0,978,1.74717,59.27562,2,Steady Load,0,normal
+0,979,1.8794,59.32625,2,Steady Load,0,normal
+0,980,1.74481,58.58841,2,Steady Load,0,normal
+0,981,1.83356,57.90262,2,Steady Load,0,normal
+0,982,1.72642,58.10956,2,Steady Load,0,normal
+0,983,1.9281,59.00156,2,Steady Load,0,normal
+0,984,1.70688,57.94462,2,Steady Load,0,normal
+0,985,1.66144,58.90828,2,Steady Load,0,normal
+0,986,1.83234,59.75594,2,Steady Load,0,normal
+0,987,1.50838,58.24842,2,Steady Load,0,normal
+0,988,1.69367,59.78243,2,Steady Load,0,normal
+0,989,1.81842,57.98921,2,Steady Load,0,normal
+0,990,1.63624,58.85386,2,Steady Load,0,normal
+0,991,1.78876,59.88767,2,Steady Load,0,normal
+0,992,1.60148,58.69437,2,Steady Load,0,normal
+0,993,1.5799,59.17167,2,Steady Load,0,normal
+0,994,1.78826,57.745,2,Steady Load,0,normal
+0,995,1.74724,58.81182,2,Steady Load,0,normal
+0,996,1.79738,58.88272,2,Steady Load,0,normal
+0,997,1.78507,58.75222,2,Steady Load,0,normal
+0,998,1.9252,58.15619,2,Steady Load,0,normal
+0,999,1.73386,59.56241,2,Steady Load,0,normal
+0,1000,1.78581,59.88342,2,Steady Load,0,normal
+0,1001,1.7311,58.16763,2,Steady Load,0,normal
+0,1002,1.7055,58.4712,2,Steady Load,0,normal
+0,1003,1.67872,58.34797,2,Steady Load,0,normal
+0,1004,1.92773,59.14829,2,Steady Load,0,normal
+0,1005,1.73419,58.76971,2,Steady Load,0,normal
+0,1006,0.77296,43.33542,3,Cooldown,0,normal
+0,1007,0.40963,36.99724,0,Idle,0,normal
+0,1008,0.51874,37.84064,0,Idle,0,normal
+0,1009,0.66722,38.7184,0,Idle,0,normal
+0,1010,0.43229,38.46452,0,Idle,0,normal
+0,1011,0.42001,38.99846,0,Idle,0,normal
+0,1012,0.46429,37.89165,0,Idle,0,normal
+0,1013,0.38804,37.1639,0,Idle,0,normal
+0,1014,0.56611,37.5498,0,Idle,0,normal
+0,1015,0.44051,37.32342,0,Idle,0,normal
+0,1016,0.46822,38.11837,0,Idle,0,normal
+0,1017,0.41295,38.06185,0,Idle,0,normal
+0,1018,0.45089,38.80715,0,Idle,0,normal
+0,1019,0.6543,38.65729,0,Idle,0,normal
+0,1020,0.44555,37.91338,0,Idle,0,normal
+0,1021,0.41003,37.77631,0,Idle,0,normal
+0,1022,0.56247,37.93897,0,Idle,0,normal
+0,1023,0.54749,37.76292,0,Idle,0,normal
+0,1024,0.44918,37.91991,0,Idle,0,normal
+0,1025,0.5646,38.18873,0,Idle,0,normal
+0,1026,0.50168,38.68806,0,Idle,0,normal
+0,1027,0.39834,38.615,0,Idle,0,normal
+0,1028,0.57221,38.60104,0,Idle,0,normal
+0,1029,0.58336,38.06026,0,Idle,0,normal
+0,1030,0.38319,37.05572,0,Idle,0,normal
+0,1031,0.29415,37.31873,0,Idle,0,normal
+0,1032,0.34883,38.47106,0,Idle,0,normal
+0,1033,0.37529,37.79549,0,Idle,0,normal
+0,1034,0.39216,38.13339,0,Idle,0,normal
+0,1035,0.51347,38.25149,0,Idle,0,normal
+0,1036,1.00033,48.14048,1,Ramp-Up,0,normal
+0,1037,1.1184,48.53035,1,Ramp-Up,0,normal
+0,1038,1.10625,50.00492,1,Ramp-Up,0,normal
+0,1039,1.12394,48.8458,1,Ramp-Up,0,normal
+0,1040,1.07724,47.67634,1,Ramp-Up,0,normal
+0,1041,2.06011,58.33029,2,Steady Load,0,normal
+0,1042,1.85989,59.56417,2,Steady Load,0,normal
+0,1043,1.64443,59.64754,2,Steady Load,0,normal
+0,1044,1.6772,57.94737,2,Steady Load,0,normal
+0,1045,1.5431,57.76204,2,Steady Load,0,normal
+0,1046,1.71668,58.45054,2,Steady Load,0,normal
+0,1047,1.74054,58.85145,2,Steady Load,0,normal
+0,1048,2.04,59.2758,2,Steady Load,0,normal
+0,1049,1.63328,58.69985,2,Steady Load,0,normal
+0,1050,2.03314,58.0321,2,Steady Load,0,normal
+0,1051,1.5922,58.32628,2,Steady Load,0,normal
+0,1052,1.8084,57.79793,2,Steady Load,0,normal
+0,1053,1.55655,58.41539,2,Steady Load,0,normal
+0,1054,1.67745,58.28065,2,Steady Load,0,normal
+0,1055,2.01053,59.24094,2,Steady Load,0,normal
+0,1056,1.72265,57.83349,2,Steady Load,0,normal
+0,1057,1.81448,59.18741,2,Steady Load,0,normal
+0,1058,1.8921,59.34541,2,Steady Load,0,normal
+0,1059,1.76041,58.09841,2,Steady Load,0,normal
+0,1060,1.78855,58.45824,2,Steady Load,0,normal
+0,1061,1.78066,58.7643,2,Steady Load,0,normal
+0,1062,1.78112,59.58367,2,Steady Load,0,normal
+0,1063,1.74524,57.36107,2,Steady Load,0,normal
+0,1064,1.65372,59.24826,2,Steady Load,0,normal
+0,1065,1.72694,56.80662,2,Steady Load,0,normal
+0,1066,1.7044,58.81245,2,Steady Load,0,normal
+0,1067,1.7525,58.16244,2,Steady Load,0,normal
+0,1068,1.66623,58.74022,2,Steady Load,0,normal
+0,1069,1.69951,58.76103,2,Steady Load,0,normal
+0,1070,1.74217,58.69919,2,Steady Load,0,normal
+0,1071,1.96542,59.25387,2,Steady Load,0,normal
+0,1072,1.80054,59.45304,2,Steady Load,0,normal
+0,1073,1.53194,59.56076,2,Steady Load,0,normal
+0,1074,1.73017,59.49698,2,Steady Load,0,normal
+0,1075,1.63513,59.77939,2,Steady Load,0,normal
+0,1076,1.83086,59.29042,2,Steady Load,0,normal
+0,1077,1.78685,58.29231,2,Steady Load,0,normal
+0,1078,1.73081,58.05138,2,Steady Load,0,normal
+0,1079,1.5192,58.95987,2,Steady Load,0,normal
+0,1080,1.6868,58.85802,2,Steady Load,0,normal
+0,1081,1.79929,58.18051,2,Steady Load,0,normal
+0,1082,1.71699,57.63848,2,Steady Load,0,normal
+0,1083,1.65782,58.67521,2,Steady Load,0,normal
+0,1084,1.84106,59.20807,2,Steady Load,0,normal
+0,1085,1.8319,59.77152,2,Steady Load,0,normal
+0,1086,0.7748,43.40573,3,Cooldown,0,normal
+0,1087,0.82944,43.77689,3,Cooldown,0,normal
+0,1088,0.62195,43.6194,3,Cooldown,0,normal
+0,1089,0.4512,37.9567,0,Idle,0,normal
+0,1090,0.56689,37.97457,0,Idle,0,normal
+0,1091,1.22055,49.72798,1,Ramp-Up,0,normal
+0,1092,0.99114,47.22359,1,Ramp-Up,0,normal
+0,1093,1.85328,59.16923,2,Steady Load,0,normal
+0,1094,1.92399,57.97932,2,Steady Load,0,normal
+0,1095,1.84719,59.59511,2,Steady Load,0,normal
+0,1096,1.6329,57.58611,2,Steady Load,0,normal
+0,1097,1.87302,57.78734,2,Steady Load,0,normal
+0,1098,1.84095,59.03933,2,Steady Load,0,normal
+0,1099,1.74358,58.16021,2,Steady Load,0,normal
+0,1100,1.87058,58.57397,2,Steady Load,0,normal
+0,1101,1.89428,60.28864,2,Steady Load,0,normal
+0,1102,0.6807,44.33241,3,Cooldown,0,normal
+0,1103,0.74016,43.13937,3,Cooldown,0,normal
+0,1104,0.85117,44.85279,3,Cooldown,0,normal
+0,1105,0.59236,45.12298,3,Cooldown,0,normal
+0,1106,0.80998,44.15394,3,Cooldown,0,normal
+0,1107,0.85417,44.0748,3,Cooldown,0,normal
+0,1108,0.72188,42.96867,3,Cooldown,0,normal
+0,1109,0.87618,43.47682,3,Cooldown,0,normal
+0,1110,0.95074,44.80133,3,Cooldown,0,normal
+0,1111,0.88581,44.71553,3,Cooldown,0,normal
+0,1112,0.81908,43.34617,3,Cooldown,0,normal
+0,1113,0.66707,44.49157,3,Cooldown,0,normal
+0,1114,0.7598,43.09134,3,Cooldown,0,normal
+0,1115,0.91476,45.7333,3,Cooldown,0,normal
+0,1116,0.8751,44.10897,3,Cooldown,0,normal
+0,1117,0.75312,44.78481,3,Cooldown,0,normal
+0,1118,0.64555,44.30766,3,Cooldown,0,normal
+0,1119,0.67139,43.61964,3,Cooldown,0,normal
+0,1120,0.77864,43.98841,3,Cooldown,0,normal
+0,1121,0.9519,44.56869,3,Cooldown,0,normal
+0,1122,0.79854,44.3811,3,Cooldown,0,normal
+0,1123,0.62631,44.04659,3,Cooldown,0,normal
+0,1124,0.73891,43.79778,3,Cooldown,0,normal
+0,1125,0.54167,37.88963,0,Idle,0,normal
+0,1126,0.4206,37.75912,0,Idle,0,normal
+0,1127,0.39336,38.10356,0,Idle,0,normal
+0,1128,0.59618,38.32681,0,Idle,0,normal
+0,1129,0.43647,37.93516,0,Idle,0,normal
+0,1130,0.49187,38.73966,0,Idle,0,normal
+0,1131,0.56546,38.75457,0,Idle,0,normal
+0,1132,0.3699,36.25737,0,Idle,0,normal
+0,1133,0.47836,38.23922,0,Idle,0,normal
+0,1134,0.55589,38.08344,0,Idle,0,normal
+0,1135,0.5279,38.04852,0,Idle,0,normal
+0,1136,0.41852,37.30604,0,Idle,0,normal
+0,1137,0.55559,38.58163,0,Idle,0,normal
+0,1138,0.39493,37.89391,0,Idle,0,normal
+0,1139,0.40437,36.96199,0,Idle,0,normal
+0,1140,0.41969,37.04828,0,Idle,0,normal
+0,1141,0.44112,36.86891,0,Idle,0,normal
+0,1142,0.41971,38.32815,0,Idle,0,normal
+0,1143,0.53383,38.59948,0,Idle,0,normal
+0,1144,0.38516,37.65833,0,Idle,0,normal
+0,1145,0.53978,38.47909,0,Idle,0,normal
+0,1146,0.45889,37.98177,0,Idle,0,normal
+0,1147,0.45228,37.14587,0,Idle,0,normal
+0,1148,0.37964,38.43506,0,Idle,0,normal
+0,1149,1.09317,47.97776,1,Ramp-Up,0,normal
+0,1150,2.09285,51.04128,1,Ramp-Up,1,bearing_wear
+0,1151,2.01486,51.89137,1,Ramp-Up,1,bearing_wear
+0,1152,1.64714,51.54061,1,Ramp-Up,1,bearing_wear
+0,1153,1.80988,52.69231,1,Ramp-Up,1,bearing_wear
+0,1154,1.89331,50.97262,1,Ramp-Up,1,bearing_wear
+0,1155,2.18169,50.72501,1,Ramp-Up,1,bearing_wear
+0,1156,1.93811,51.76629,1,Ramp-Up,1,bearing_wear
+0,1157,2.09222,53.44152,1,Ramp-Up,1,bearing_wear
+0,1158,1.59822,51.72266,1,Ramp-Up,1,bearing_wear
+0,1159,2.2836,54.78238,1,Ramp-Up,1,bearing_wear
+0,1160,1.81066,51.63195,1,Ramp-Up,1,bearing_wear
+0,1161,1.85365,51.51163,1,Ramp-Up,1,bearing_wear
+0,1162,2.18378,52.47421,1,Ramp-Up,1,bearing_wear
+0,1163,1.88434,53.81492,1,Ramp-Up,1,bearing_wear
+0,1164,1.86614,53.47295,1,Ramp-Up,1,bearing_wear
+0,1165,1.59927,52.64574,1,Ramp-Up,1,bearing_wear
+0,1166,1.88954,51.95054,1,Ramp-Up,1,bearing_wear
+0,1167,1.58461,52.36148,1,Ramp-Up,1,bearing_wear
+0,1168,2.09037,53.36198,1,Ramp-Up,1,bearing_wear
+0,1169,2.01337,51.08583,1,Ramp-Up,1,bearing_wear
+0,1170,2.31381,53.97224,1,Ramp-Up,1,bearing_wear
+0,1171,1.73508,52.79813,1,Ramp-Up,1,bearing_wear
+0,1172,2.74845,64.04108,2,Steady Load,1,bearing_wear
+0,1173,2.61903,63.06804,2,Steady Load,1,bearing_wear
+0,1174,1.56421,49.12133,3,Cooldown,1,bearing_wear
+0,1175,1.48174,49.76557,3,Cooldown,1,bearing_wear
+0,1176,1.3173,47.88741,3,Cooldown,1,bearing_wear
+0,1177,1.48752,46.77708,3,Cooldown,1,bearing_wear
+0,1178,1.35415,41.57845,0,Idle,1,bearing_wear
+0,1179,1.30381,43.74444,0,Idle,1,bearing_wear
+0,1180,1.37087,43.58031,0,Idle,1,bearing_wear
+0,1181,2.25772,54.65919,1,Ramp-Up,1,bearing_wear
+0,1182,2.75838,64.46805,2,Steady Load,1,bearing_wear
+0,1183,2.12213,61.7997,2,Steady Load,1,bearing_wear
+0,1184,2.91543,63.11297,2,Steady Load,1,bearing_wear
+0,1185,2.55975,62.48701,2,Steady Load,1,bearing_wear
+0,1186,2.62192,62.47144,2,Steady Load,1,bearing_wear
+0,1187,2.12332,49.96761,3,Cooldown,1,bearing_wear
+0,1188,1.5359,43.81101,0,Idle,1,bearing_wear
+0,1189,1.41802,42.03946,0,Idle,1,bearing_wear
+0,1190,1.23601,41.1418,0,Idle,1,bearing_wear
+0,1191,1.52484,42.04295,0,Idle,1,bearing_wear
+0,1192,1.2022,44.6282,0,Idle,1,bearing_wear
+0,1193,1.74236,52.39718,1,Ramp-Up,1,bearing_wear
+0,1194,2.63356,61.90967,2,Steady Load,1,bearing_wear
+0,1195,2.46775,63.29199,2,Steady Load,1,bearing_wear
+0,1196,2.68782,63.83277,2,Steady Load,1,bearing_wear
+0,1197,2.47684,61.92361,2,Steady Load,1,bearing_wear
+0,1198,2.61405,64.53734,2,Steady Load,1,bearing_wear
+0,1199,2.67049,64.85566,2,Steady Load,1,bearing_wear
+0,1200,2.89389,62.10459,2,Steady Load,1,bearing_wear
+0,1201,3.05216,62.65704,2,Steady Load,1,bearing_wear
+0,1202,2.6701,64.67943,2,Steady Load,1,bearing_wear
+0,1203,2.50678,61.83277,2,Steady Load,1,bearing_wear
+0,1204,2.87805,63.30637,2,Steady Load,1,bearing_wear
+0,1205,2.38764,62.84703,2,Steady Load,1,bearing_wear
+0,1206,2.69928,63.45111,2,Steady Load,1,bearing_wear
+0,1207,2.61226,63.64634,2,Steady Load,1,bearing_wear
+0,1208,2.77345,62.5245,2,Steady Load,1,bearing_wear
+0,1209,2.99883,63.64243,2,Steady Load,1,bearing_wear
+0,1210,2.88181,63.13576,2,Steady Load,1,bearing_wear
+0,1211,1.72813,49.7942,3,Cooldown,1,bearing_wear
+0,1212,1.22614,46.91416,3,Cooldown,1,bearing_wear
+0,1213,1.58596,49.61692,3,Cooldown,1,bearing_wear
+0,1214,1.79061,47.49357,3,Cooldown,1,bearing_wear
+0,1215,0.74653,44.99096,3,Cooldown,0,normal
+0,1216,0.8986,42.86409,3,Cooldown,0,normal
+0,1217,0.69277,42.58559,3,Cooldown,0,normal
+0,1218,0.86262,43.45831,3,Cooldown,0,normal
+0,1219,0.7512,44.19497,3,Cooldown,0,normal
+0,1220,0.75777,44.03423,3,Cooldown,0,normal
+0,1221,0.67905,44.40524,3,Cooldown,0,normal
+0,1222,0.9505,43.96532,3,Cooldown,0,normal
+0,1223,0.83894,43.99467,3,Cooldown,0,normal
+0,1224,0.89653,44.75867,3,Cooldown,0,normal
+0,1225,0.65323,43.04727,3,Cooldown,0,normal
+0,1226,1.05829,44.33229,3,Cooldown,0,normal
+0,1227,0.79075,43.97715,3,Cooldown,0,normal
+0,1228,0.97265,45.21946,3,Cooldown,0,normal
+0,1229,1.0238,45.07403,3,Cooldown,0,normal
+0,1230,0.70363,42.85717,3,Cooldown,0,normal
+0,1231,0.67813,44.71692,3,Cooldown,0,normal
+0,1232,0.6089,38.68861,0,Idle,0,normal
+0,1233,0.52181,38.7246,0,Idle,0,normal
+0,1234,0.49482,38.08992,0,Idle,0,normal
+0,1235,0.36496,38.46157,0,Idle,0,normal
+0,1236,0.46859,37.72093,0,Idle,0,normal
+0,1237,0.46654,37.68007,0,Idle,0,normal
+0,1238,0.38438,38.69622,0,Idle,0,normal
+0,1239,0.33157,37.38731,0,Idle,0,normal
+0,1240,0.40451,38.85147,0,Idle,0,normal
+0,1241,0.34922,38.81616,0,Idle,0,normal
+0,1242,0.39459,36.95095,0,Idle,0,normal
+0,1243,0.27895,38.01769,0,Idle,0,normal
+0,1244,0.51019,38.16212,0,Idle,0,normal
+0,1245,0.49939,37.18579,0,Idle,0,normal
+0,1246,0.33792,37.99582,0,Idle,0,normal
+0,1247,0.36579,36.72555,0,Idle,0,normal
+0,1248,0.42841,38.38761,0,Idle,0,normal
+0,1249,0.33415,37.85771,0,Idle,0,normal
+0,1250,0.41223,37.94921,0,Idle,0,normal
+0,1251,0.27476,37.32959,0,Idle,0,normal
+0,1252,0.44456,38.07884,0,Idle,0,normal
+0,1253,0.33422,37.29145,0,Idle,0,normal
+0,1254,0.52648,37.63702,0,Idle,0,normal
+0,1255,0.52722,37.65894,0,Idle,0,normal
+0,1256,0.13636,37.154,0,Idle,0,normal
+0,1257,0.54268,38.37281,0,Idle,0,normal
+0,1258,0.52161,38.41415,0,Idle,0,normal
+0,1259,0.59194,38.59583,0,Idle,0,normal
+0,1260,0.43464,38.28902,0,Idle,0,normal
+0,1261,0.39965,37.15787,0,Idle,0,normal
+0,1262,0.45037,38.89247,0,Idle,0,normal
+0,1263,0.52781,37.87147,0,Idle,0,normal
+0,1264,0.46297,38.45951,0,Idle,0,normal
+0,1265,0.5574,37.89792,0,Idle,0,normal
+0,1266,0.44073,37.05971,0,Idle,0,normal
+0,1267,0.62546,38.98277,0,Idle,0,normal
+0,1268,0.59053,37.98644,0,Idle,0,normal
+0,1269,0.55631,37.65751,0,Idle,0,normal
+0,1270,0.29253,37.88234,0,Idle,0,normal
+0,1271,0.4032,37.81549,0,Idle,0,normal
+0,1272,0.43673,37.63331,0,Idle,0,normal
+0,1273,0.49221,37.32509,0,Idle,0,normal
+0,1274,0.45824,38.23673,0,Idle,0,normal
+0,1275,0.39603,38.14968,0,Idle,0,normal
+0,1276,1.04634,48.42414,1,Ramp-Up,0,normal
+0,1277,1.8305,58.56215,2,Steady Load,0,normal
+0,1278,1.83539,59.43014,2,Steady Load,0,normal
+0,1279,1.62285,58.5048,2,Steady Load,0,normal
+0,1280,1.72065,58.46014,2,Steady Load,0,normal
+0,1281,1.57812,57.44107,2,Steady Load,0,normal
+0,1282,1.64804,57.85803,2,Steady Load,0,normal
+0,1283,1.82637,57.77297,2,Steady Load,0,normal
+0,1284,1.67355,58.50507,2,Steady Load,0,normal
+0,1285,1.72797,58.1148,2,Steady Load,0,normal
+0,1286,1.65179,57.97114,2,Steady Load,0,normal
+0,1287,1.79893,59.64221,2,Steady Load,0,normal
+0,1288,1.86462,58.35678,2,Steady Load,0,normal
+0,1289,1.62511,58.93702,2,Steady Load,0,normal
+0,1290,1.9003,59.32345,2,Steady Load,0,normal
+0,1291,1.74108,57.34648,2,Steady Load,0,normal
+0,1292,1.66947,57.92896,2,Steady Load,0,normal
+0,1293,1.72727,57.98548,2,Steady Load,0,normal
+0,1294,1.86525,59.3701,2,Steady Load,0,normal
+0,1295,1.68627,58.39325,2,Steady Load,0,normal
+0,1296,1.72075,57.68537,2,Steady Load,0,normal
+0,1297,1.64068,58.47351,2,Steady Load,0,normal
+0,1298,1.64194,57.98056,2,Steady Load,0,normal
+0,1299,1.47023,56.63195,2,Steady Load,0,normal
+0,1300,1.68188,58.618,2,Steady Load,0,normal
+0,1301,1.66556,58.00792,2,Steady Load,0,normal
+0,1302,1.84918,59.9756,2,Steady Load,0,normal
+0,1303,1.57902,58.8709,2,Steady Load,0,normal
+0,1304,1.76751,58.85244,2,Steady Load,0,normal
+0,1305,1.8253,58.08055,2,Steady Load,0,normal
+0,1306,1.78879,58.60894,2,Steady Load,0,normal
+0,1307,1.70791,56.96981,2,Steady Load,0,normal
+0,1308,1.77953,58.9533,2,Steady Load,0,normal
+0,1309,1.86594,57.82158,2,Steady Load,0,normal
+0,1310,1.81534,58.41293,2,Steady Load,0,normal
+0,1311,1.74449,59.08195,2,Steady Load,0,normal
+0,1312,1.68391,58.3627,2,Steady Load,0,normal
+0,1313,1.48324,57.86144,2,Steady Load,0,normal
+0,1314,1.71666,58.60366,2,Steady Load,0,normal
+0,1315,1.75617,59.26244,2,Steady Load,0,normal
+0,1316,0.73213,43.09294,3,Cooldown,0,normal
+0,1317,0.91964,43.73009,3,Cooldown,0,normal
+0,1318,0.70111,44.03951,3,Cooldown,0,normal
+0,1319,0.81016,43.81555,3,Cooldown,0,normal
+0,1320,0.85785,44.63414,3,Cooldown,0,normal
+0,1321,0.88429,43.63013,3,Cooldown,0,normal
+0,1322,0.90977,43.84472,3,Cooldown,0,normal
+0,1323,0.69241,43.05482,3,Cooldown,0,normal
+0,1324,0.69539,42.39371,3,Cooldown,0,normal
+0,1325,0.75765,43.88389,3,Cooldown,0,normal
+0,1326,0.90097,44.03103,3,Cooldown,0,normal
+0,1327,0.76655,44.02363,3,Cooldown,0,normal
+0,1328,0.36893,38.36508,0,Idle,0,normal
+0,1329,0.40708,37.84127,0,Idle,0,normal
+0,1330,0.53812,37.5994,0,Idle,0,normal
+0,1331,0.49423,38.72285,0,Idle,0,normal
+0,1332,0.35501,38.12526,0,Idle,0,normal
+0,1333,0.51634,37.86528,0,Idle,0,normal
+0,1334,0.36069,36.90428,0,Idle,0,normal
+0,1335,0.47529,39.36669,0,Idle,0,normal
+0,1336,0.45349,39.4197,0,Idle,0,normal
+0,1337,1.04912,47.06506,1,Ramp-Up,0,normal
+0,1338,1.00219,47.32957,1,Ramp-Up,0,normal
+0,1339,1.20974,49.06489,1,Ramp-Up,0,normal
+0,1340,1.16695,47.81022,1,Ramp-Up,0,normal
+0,1341,1.15297,47.10133,1,Ramp-Up,0,normal
+0,1342,0.81863,46.70388,1,Ramp-Up,0,normal
+0,1343,1.12341,49.17585,1,Ramp-Up,0,normal
+0,1344,1.07795,46.55751,1,Ramp-Up,0,normal
+0,1345,1.03315,46.74707,1,Ramp-Up,0,normal
+0,1346,1.6613,58.93746,2,Steady Load,0,normal
+0,1347,1.48247,58.00648,2,Steady Load,0,normal
+0,1348,1.73809,59.31675,2,Steady Load,0,normal
+0,1349,1.81536,58.83696,2,Steady Load,0,normal
+0,1350,1.72987,58.8247,2,Steady Load,0,normal
+0,1351,1.64853,57.37186,2,Steady Load,0,normal
+0,1352,1.85267,59.44201,2,Steady Load,0,normal
+0,1353,1.80049,57.96651,2,Steady Load,0,normal
+0,1354,1.99235,57.90295,2,Steady Load,0,normal
+0,1355,1.94603,59.33083,2,Steady Load,0,normal
+0,1356,1.97093,58.69561,2,Steady Load,0,normal
+0,1357,1.77815,60.33559,2,Steady Load,0,normal
+0,1358,1.71719,58.51462,2,Steady Load,0,normal
+0,1359,1.73696,58.41411,2,Steady Load,0,normal
+0,1360,1.81825,58.86407,2,Steady Load,0,normal
+0,1361,1.79238,57.87762,2,Steady Load,0,normal
+0,1362,0.84485,44.25067,3,Cooldown,0,normal
+0,1363,0.70965,44.68713,3,Cooldown,0,normal
+0,1364,0.81528,43.94601,3,Cooldown,0,normal
+0,1365,0.73494,43.11105,3,Cooldown,0,normal
+0,1366,0.71401,43.70834,3,Cooldown,0,normal
+0,1367,0.8691,43.76192,3,Cooldown,0,normal
+0,1368,0.88186,43.2016,3,Cooldown,0,normal
+0,1369,0.79027,43.32166,3,Cooldown,0,normal
+0,1370,0.74609,44.4438,3,Cooldown,0,normal
+0,1371,0.40447,38.75941,0,Idle,0,normal
+0,1372,0.40051,38.77291,0,Idle,0,normal
+0,1373,0.45558,38.41914,0,Idle,0,normal
+0,1374,0.5885,37.79071,0,Idle,0,normal
+0,1375,0.35426,37.60062,0,Idle,0,normal
+0,1376,0.57347,39.13634,0,Idle,0,normal
+0,1377,1.01971,48.81477,1,Ramp-Up,0,normal
+0,1378,1.00629,47.44257,1,Ramp-Up,0,normal
+0,1379,1.1346,47.54227,1,Ramp-Up,0,normal
+0,1380,1.19538,48.98154,1,Ramp-Up,0,normal
+0,1381,0.95379,48.16298,1,Ramp-Up,0,normal
+0,1382,1.24223,48.51111,1,Ramp-Up,0,normal
+0,1383,0.93848,47.69434,1,Ramp-Up,0,normal
+0,1384,1.15818,48.39495,1,Ramp-Up,0,normal
+0,1385,0.95777,47.62957,1,Ramp-Up,0,normal
+0,1386,1.02542,47.56894,1,Ramp-Up,0,normal
+0,1387,1.12881,48.48045,1,Ramp-Up,0,normal
+0,1388,1.02634,47.74728,1,Ramp-Up,0,normal
+0,1389,0.94421,47.89817,1,Ramp-Up,0,normal
+0,1390,1.03381,47.76479,1,Ramp-Up,0,normal
+0,1391,1.08166,47.93918,1,Ramp-Up,0,normal
+0,1392,1.13448,47.98111,1,Ramp-Up,0,normal
+0,1393,1.1072,48.91248,1,Ramp-Up,0,normal
+0,1394,1.23459,49.97233,1,Ramp-Up,0,normal
+0,1395,0.95425,46.98668,1,Ramp-Up,0,normal
+0,1396,1.19767,48.42532,1,Ramp-Up,0,normal
+0,1397,1.04189,48.65556,1,Ramp-Up,0,normal
+0,1398,1.11372,48.00985,1,Ramp-Up,0,normal
+0,1399,0.91975,47.24056,1,Ramp-Up,0,normal
